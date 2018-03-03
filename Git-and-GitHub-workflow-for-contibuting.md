@@ -27,7 +27,7 @@ Following that, any changes that you want to eventually make to the master branc
 7. Assign the pull request a reviewer, selecting a member of the `nircam_simulator` team. They will review your pull request and either accept the request and merge, or ask for additional changes.
 
 8. Iterate with your reviewer(s) on additional changes if necessary. This will involve addressing any comments on your pull request which can be found on this [webpage](https://github.com/spacetelescope/nircam_simulator/pulls). 
-*You may end up iterating over steps 4.B, 4.C and 5 several times while working with your reviewer - do not despair.*
+*You may end up iterating over steps 4.ii, 4.iii and 5 several times while working with your reviewer - do not despair.*
 
 9. Once the pull request has been accepted and merged, you can delete your local branch with `git branch -d <branchname>`.
 
