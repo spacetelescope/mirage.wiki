@@ -11,7 +11,6 @@ Following that, any changes that you want to eventually make to the master branc
 3. Ensure that the personal fork is pointing to the `upstream` `spacetelescope/nircam_simulator` repository with: `git remote add upstream https://github.com/spacetelescope/nircam_simulator.git`. Note that this only has to be done once.
 
 4. Create a branch on the cloned personal fork to develop software changes on. Branch names should be short but descriptive (e.g. `new-database-table` or `fix-ingest-algorithm`) and not too generic (e.g. `bug-fix`). Also consistent use of hyphens is encouraged.
-
   1. `git branch <branchname>` - you only need to do this when you first create your branch. 
   2. `git checkout <branchname>` - you can use this command to switch back and forth between existing branches.
   3. Perform local software changes using the nominal git add/git commit -m cycle: 
