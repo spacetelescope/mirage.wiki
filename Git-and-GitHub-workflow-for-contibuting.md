@@ -12,16 +12,16 @@ Following that, any changes that you want to eventually make to the master branc
 
 4. Create a branch on the cloned personal fork to develop software changes on. Branch names should be short but descriptive (e.g. `new-database-table` or `fix-ingest-algorithm`) and not too generic (e.g. `bug-fix`). Also consistent use of hyphens is encouraged.
 
-  A. `git branch <branchname>` - you only need to do this when you first create your branch. 
-  B. `git checkout <branchname>` - you can use this command to switch back and forth between existing branches.
-  C. Perform local software changes using the nominal git add/git commit -m cycle: 
-     i. `git status` - allows you to see which files have changed. 
-     ii. `git add <new or changed files you want to commit>` - stage updated files 
-     iii. `git commit -m 'Explanation of changes you've done with these files'`
+  1. `git branch <branchname>` - you only need to do this when you first create your branch. 
+  2. `git checkout <branchname>` - you can use this command to switch back and forth between existing branches.
+  3. Perform local software changes using the nominal git add/git commit -m cycle: 
+     1. `git status` - allows you to see which files have changed. 
+     2. `git add <new or changed files you want to commit>` - stage updated files 
+     3. `git commit -m 'Explanation of changes you've done with these files'`
 
 5. Push the branch to the personal fork of the GitHub repository - this will deliver all committed changes to the branch version on the web which makes it accessible to other team members. The following are the commands to do this:
-  A. `git push origin <branchname>` for your first push, or 
-  B. `git push <branchname>` will also work after the first push of your branch.
+  1. `git push origin <branchname>` for your first push, or 
+  2. `git push <branchname>` will also work after the first push of your branch.
 
 6. On the `spacetelescope` `nircam_simulator` [GitHub repository](https://github.com/spacetelescope/nircam_simulator), create a pull request - there is a button for that on your fork's page. You will want to set the base fork pointing to `spacetelescope:master` and the head fork pointing to the branch on your personal fork (i.e. `username:branchname`). Note that if the branch is still under heavy development, you can put `WIP:` at the beginning of the pull request title to signify that the pull request is still a work in progress (i.e. `WIP: Example Pull Request Title`). Not until the `WIP:` tag is explicitly removed will the pull request be deemed 'mergable'.
 
