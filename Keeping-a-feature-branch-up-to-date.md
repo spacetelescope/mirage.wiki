@@ -23,4 +23,6 @@ Meanwhile on `origin/proper-pam`, it already has your local commits because you 
 Push changes to `origin/proper-pam` (which already exists). Forcing is necessary because the local branch now contains the commits from `upstream/master` that have happened since `proper-pam` was created, but they have been inserted before the commits in `proper-pam`. This means that the local `proper-pam` and `origin/proper-pam` have diverged.
 1. **`git push -u origin proper-pam -f`**
 
+NOTE: You should only do this if no one else is working off the same feature branch, and no one has forked from your `origin`.
+
 At this point `origin/proper-pam` is based on the current `upstream/master`, so you can submit/update a pull request and merge the changes into `upstream/master`.
