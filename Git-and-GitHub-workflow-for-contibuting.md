@@ -8,7 +8,7 @@ Following that, any changes that you want to eventually make to the master branc
 
 2. Make a local copy of your personal fork by cloning the repository (e.g. `git clone git@github.com:username/mirage.git`, found by clicking the green "clone or download" button.). Note that, unless you explicitly delete your clone of the fork, this only has to be done once.
 
-3. Ensure that the personal fork is pointing to the `upstream` `spacetelescope/mirage` repository with: `git remote add upstream git@github.com:spacetelescope/mirage.git`. Note that this only has to be done once.
+3. `cd` into your newly cloned repo, and ensure that the personal fork is pointing to the `upstream` `spacetelescope/mirage` repository with: `git remote add upstream git@github.com:spacetelescope/mirage.git`. Note that this only has to be done once.
 
 4. Create a branch on the cloned personal fork to develop software changes on. Branch names should be short but descriptive (e.g. `new-database-table` or `fix-ingest-algorithm`) and not too generic (e.g. `bug-fix`). Also consistent use of hyphens is encouraged.
     1. `git branch <branchname>` - you only need to do this when you first create your branch. 
