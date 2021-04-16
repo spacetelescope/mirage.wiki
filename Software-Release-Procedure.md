@@ -22,7 +22,8 @@ vx.y.z should be opened off of `master`, where vx.y.z is the version number of t
 2. Update the version number in <locations that store the version number>
 
 <Update all locations of hard-coded version numbers. For example, the VERSION variable in setup.py should be
-updated to the new version number, using the x.y.z convention.>
+updated to the new version number, using the x.y.z convention.> CURRENTLY FOR MIRAGE, THE VERSION NUMBER IS
+NOT HARD CODED ANYWHERE.
 
 3. Update the release notes
 
@@ -32,15 +33,15 @@ the project, and look for commits in which a pull request was merged.
 
 4. Open, review, and merge pull requests with the release procedure changes
 
-Once you've committed the changes from (2), (3), and (4) in your branch, push your branch to GitHub using
-the upstream remote, open two pull requests: one that points to the production branch (i.e. `stable`), and one
+Once you've committed the changes from (2) and (3) in your branch, push your branch to GitHub to
+the **upstream** remote. Then open two pull requests: one that points to the production branch (i.e. `stable`), and one
 that points to `master`. Assign reviewers. Either you or the reviewer should eventually merge these pull
 requests.
 
 5. Create a new tag/release on GitHub
 
-Once the pull request into the production branch from (5) has been merged, click on the releases button on the
-main page of the repository, then hit the "Draft a new release button". The "Tag version" should be the version
+Once the pull request into the production branch from (4) has been merged, click on the releases button on the
+main page of the repository, then hit the "Draft a new release" button. The "Tag version" should be the version
 number of the release, the "Target" should be the production branch, the "Release title" should (also) be the
 version number of the release, and the "Description" should match that of the changelog entry in (4). Once all
 of that information is added, hit the big green "Publish" release button.
