@@ -48,7 +48,7 @@ of that information is added, hit the big green "Publish" release button.
 
 6. Upload new version of software to PyPI
 
-To upload the new tagged version of the software to PyPI, run the following:
+To upload the new tagged version of the software to PyPI, run the following while still in the new branch (not the updated production branch):
 
 - python setup.py sdist bdist_wheel
 - twine upload -u '$<pypi_username>' -p '$<pypi_password>' --repository-url https://upload.pypi.org/legacy/
