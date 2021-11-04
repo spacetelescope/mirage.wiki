@@ -16,20 +16,16 @@ Detailed instructions for performing a release are given below:
 1. Create a new branch for changes related to the version release procedure
 
 Make sure that your local version of the `master` branch is up-to-date. A new branch with the naming convention
-vx.y.z should be opened off of `master`, where vx.y.z is the version number of the release
-(e.g. v0.4.1). This branch should be used for the changes described below.
+versionx.y.z should be opened off of `master`, where versionx.y.z is the version number of the release
+(e.g. version2.2.0). This branch should be used for the changes described below.
 
-2. Update the version number in <locations that store the version number>
-
-<Update all locations of hard-coded version numbers. For example, the VERSION variable in setup.py should be
-updated to the new version number, using the x.y.z convention.> CURRENTLY FOR MIRAGE, THE VERSION NUMBER IS
-NOT HARD CODED ANYWHERE.
-
-3. Update the release notes
+2. Update the release notes
 
 In CHANGES.rst, write a concise but detailed description of all of the notable changes that have
 occurred since the last release. One way to acquire this information is to scroll through the commit history of
 the project, and look for commits in which a pull request was merged.
+
+3. Tag the commit with the new version number
 
 4. Open, review, and merge pull requests with the release procedure changes
 
