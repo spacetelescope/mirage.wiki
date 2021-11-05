@@ -27,9 +27,12 @@ the project, and look for commits in which a pull request was merged.
 
 3. Tag the commit with the new version number
 
+Once you have committed the updates to CHANGES.rst, add a tag to the commit using:
+git tag -a v2.2.0 -m "Version 2.2.0"
+
 4. Open, review, and merge pull requests with the release procedure changes
 
-Once you've committed the changes from (2) and (3) in your branch, push your branch to GitHub to
+Once you've committed the changes from (3) in your branch, push your branch to GitHub to
 the **upstream** remote. Then open two pull requests: one that points to the production branch (i.e. `stable`), and one
 that points to `master`. Assign reviewers. Either you or the reviewer should eventually merge these pull
 requests.
