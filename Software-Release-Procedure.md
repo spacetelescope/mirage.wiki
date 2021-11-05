@@ -1,7 +1,3 @@
-**Updates still need to be made below re:versioning. We have no hard-coded version numbers in Mirage, so in that respect
-step 2 can be removed. It might be helpful to add in a step where `git tag` is used to tag one of the commits
-with the new version number. Perhaps the commit made while updating CHANGES.rst is where `git tag` should be used**
-
 The Mirage team performs a software release when significant new changes to the code base have been made. We employ the following procedure for creating a new release:
 
     1. Create a new branch for changes related to the version release procedure
