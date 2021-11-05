@@ -5,8 +5,8 @@ with the new version number. Perhaps the commit made while updating CHANGES.rst 
 The Mirage team performs a software release when significant new changes to the code base have been made. We employ the following procedure for creating a new release:
 
     1. Create a new branch for changes related to the version release procedure
-    2. Update appropriate version numbers in <locations that store the version number>,
-    3. Update the release notes
+    2. Update the release notes
+    3. Tag the commit with the new version number
     4. Open, review, and merge pull request with the release procedure changes
     5. Create a new tag/release on GitHub/GitLab
     6. Upload new version of software to PyPI
@@ -17,7 +17,7 @@ Detailed instructions for performing a release are given below:
 
 Make sure that your local version of the `master` branch is up-to-date. A new branch with the naming convention
 versionx.y.z should be opened off of `master`, where versionx.y.z is the version number of the release
-(e.g. version2.2.0). This branch should be used for the changes described below.
+(e.g. version2.2.0). This branch should be used for the changes described below. Note that a branch name of "version2.2.0" is preferred over "v2.2.0" because it must have a different name than the git tag added in step 3.
 
 2. Update the release notes
 
@@ -27,7 +27,7 @@ the project, and look for commits in which a pull request was merged.
 
 3. Tag the commit with the new version number
 
-Once you have committed the updates to CHANGES.rst, add a tag to the commit using:
+Once you have committed the updates to CHANGES.rst, add a tag to the commit using (e.g.):
 git tag -a v2.2.0 -m "Version 2.2.0"
 
 4. Open, review, and merge pull requests with the release procedure changes
