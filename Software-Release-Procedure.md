@@ -4,8 +4,9 @@ The Mirage team performs a software release when significant new changes to the 
     2. Update the release notes
     3. Tag the commit with the new version number
     4. Open, review, and merge pull request with the release procedure changes
-    5. Create a new tag/release on GitHub/GitLab
-    6. Upload new version of software to PyPI
+    5. Push the new tags to github
+    6. Create a new tag/release on GitHub/GitLab
+    7. Upload new version of software to PyPI
 
 Detailed instructions for performing a release are given below:
 
@@ -33,7 +34,10 @@ the **upstream** remote. Then open two pull requests: one that points to the pro
 that points to `master`. Assign reviewers. Either you or the reviewer should eventually merge these pull
 requests.
 
-5. Create a new tag/release on GitHub
+5. Push the tags to origin/upstream.
+    e.g. git push origin v2.2.0
+
+6. Create a new tag/release on GitHub
 
 Once the pull request into the production branch from (4) has been merged, click on the releases button on the
 main page of the repository, then hit the "Draft a new release" button. The "Tag version" should be the version
@@ -41,7 +45,7 @@ number of the release, the "Target" should be the production branch, the "Releas
 version number of the release, and the "Description" should match that of the changelog entry in (4). Once all
 of that information is added, hit the big green "Publish" release button.
 
-6. Upload new version of software to PyPI
+7. Upload new version of software to PyPI
 
 To upload the new tagged version of the software to PyPI, run the following while still in the new branch (not the updated production branch):
 
