@@ -50,5 +50,16 @@ of that information is added, hit the big green "Publish" release button.
 To upload the new tagged version of the software to PyPI, run the following while still in the new branch (not the updated production branch):
 
 - python setup.py sdist bdist_wheel
+
+Upload using twine and a Pypi API token.
+
+Set your username to __token__
+Set your password to the token value, including the pypi- prefix
+For example, if you are using [Twine](https://pypi.org/project/twine/) to upload your projects to PyPI, set up your $HOME/.pypirc file like this:
+
+[pypi]
+  username = __token__
+  password = pypi-toke_code_here
+
 - twine upload -u '$<pypi_username>' -p '$<pypi_password>' --repository-url https://upload.pypi.org/legacy/
   --skip-existing dist/*
