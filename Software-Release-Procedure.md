@@ -61,8 +61,8 @@ For example, if you are using [Twine](https://pypi.org/project/twine/) to upload
   username = __token__
   password = pypi-toke_code_here
 
-Once the ~.pypirc file is created, I think (this is untested) you can do:
-- twine upload --repository-url https://upload.pypi.org/legacy/ --skip-existing dist/*
+Once the ~.pypirc file is created, you can do:
+- twine upload --skip-existing dist/*
 
 If that doesn't work, you can follow the instructions above about setting username to __token__ and password to the token value.
 - twine upload -u '$<pypi_username>' -p '$<pypi_password>' --repository-url https://upload.pypi.org/legacy/
