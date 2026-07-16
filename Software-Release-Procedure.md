@@ -31,7 +31,7 @@ git tag -a v2.2.0 -m "Version 2.2.0"
 
 Once you've committed the changes from (3) in your branch, push your branch to GitHub to
 the **upstream** remote. Then open two pull requests: one that points to the production branch (i.e. `stable`), and one
-that points to `master`. Assign reviewers. Either you or the reviewer should eventually merge these pull
+that points to `main`. Assign reviewers. Either you or the reviewer should eventually merge these pull
 requests.
 
 5. Push the tags to origin/upstream.
