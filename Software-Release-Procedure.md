@@ -12,8 +12,8 @@ Detailed instructions for performing a release are given below:
 
 1. Create a new branch for changes related to the version release procedure
 
-Make sure that your local version of the `master` branch is up-to-date. A new branch with the naming convention
-versionx.y.z should be opened off of `master`, where versionx.y.z is the version number of the release
+Make sure that your local version of the `main` branch is up-to-date. A new branch with the naming convention
+versionx.y.z should be opened off of `main`, where versionx.y.z is the version number of the release
 (e.g. version2.2.0). This branch should be used for the changes described below. Note that a branch name of "version2.2.0" is preferred over "v2.2.0" because it must have a different name than the git tag added in step 3.
 
 2. Update the release notes
