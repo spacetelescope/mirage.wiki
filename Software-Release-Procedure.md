@@ -47,23 +47,5 @@ of that information is added, hit the big green "Publish" release button.
 
 7. Upload new version of software to PyPI
 
-To upload the new tagged version of the software to PyPI, run the following while still in the new branch (not the updated production branch):
+Starting with version 2.5.0 of mirage, when you publish a release (step 6 above), environment files that accompany the release should be automatically created, and the release should be uploaded to pypi, via a Trusted Publisher. No need for any manual upload.
 
-- python setup.py sdist bdist_wheel
-
-Upload using twine and a Pypi API token.
-
-Set your username to __token__
-Set your password to the token value, including the pypi- prefix
-For example, if you are using [Twine](https://pypi.org/project/twine/) to upload your projects to PyPI, set up your $HOME/.pypirc file like this:
-
-[pypi]
-  username = __token__
-  password = pypi-toke_code_here
-
-Once the ~.pypirc file is created, you can do:
-- twine upload --skip-existing dist/*
-
-If that doesn't work, you can follow the instructions above about setting username to __token__ and password to the token value.
-- twine upload -u '$<pypi_username>' -p '$<pypi_password>' --repository-url https://upload.pypi.org/legacy/
-  --skip-existing dist/*
